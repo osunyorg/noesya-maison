@@ -27,7 +27,7 @@ search:
   summary: >-
     <p>Mutualiser les données de votre territoire ? Bifurquer vers des logiciels libres ? Organiser vos contenus dans un site éco-conçu et régi par la logique de commun ? Si vous êtes prêt·es à passer des bonnes résolutions à l’action, cette soirée avec des acteurs locaux des communs numériques est faite pour vous.</p>
   body: >-
-    <p>  <br>Cette soirée sera l’occasion de découvrir des outils cartographiques avec Teritorio, des sites web accessibles et éco-conçus avec noesya, et des outils collaboratifs en ligne avec Yaal Coop.</p>  <p> L'événement est  <br> Organisé et animé par l’Université Bordeaux Montaigne.  <br> Soutenu par Bordeaux Métropole et s’inscrit dans la semaine des Droits du Numérique.  <br> Hébergé par la maison noesya. </p>  <p> Au programme  <br>18h30 : Accueil des participant·e·s</p>  <p>18h45 : Un petit mot d'intro <br>Par Florian Harmand (designer-chercheur, laboratoire MICA) et Rémi Labarthe (doctorant en géographie, laboratoire PASSAGES).</p>  <p>19h00 : chaque acteur·ice des communs numériques se prête à l'exercice... <br>• une courte présentation et un cas d'usage (10 min) • une démo (5 min) • des réponses aux questions (15 min)</p>  <p>20h30 : doléances pour les communs numériques par les participant·e·s <br>• de quoi ai-je besoin au quotidien ? • ce que j'ai déjà essayé • ce qui bloque dans mon usage des communs numériques</p>  <p>21h15 : discussions libres</p>  <p> Intervenants et fonction  <br>Vincent Bergeot (directeur chez Teritorio), Eloi Rivard (développeur de LaSuite.coop chez Yaal Coop), Alexis Benoit et Olivia Simonet (développeur et développeuse chez noesya).</p>  <p> Structure(s) porteuse(s) de l’activité </p>  <p> Structures associées </p>  <p>Teritorio</p>  <p> Lieu de l'événement Accès :  événement gratuit mais inscription obligatoire (30 places max).   Lien si inscription :  https://framaforms.org/soiree-cooperer-avec-les-communs-a-la-maison-noesya-le-091226-1792507670 Contact de référence :  Florian Harmand - florian.harmand@u-bordeaux-montaigne.fr <br>Maison noesya <br>15 rue des Bouviers</p>  <p>33800 <br>Bordeaux <br>France</p>
+    <p>  <br>Cette soirée sera l’occasion de découvrir des outils cartographiques avec Teritorio, des sites web accessibles et éco-conçus avec noesya, et des outils collaboratifs en ligne avec Yaal Coop.</p>  <p> L'événement est  <br>   <br> Organisé et animé par l’Université Bordeaux Montaigne.  <br> Soutenu par Bordeaux Métropole et s’inscrit dans la semaine des Droits du Numérique.  <br> Hébergé par la maison noesya. </p>  <p> Au programme  <br>   <br>18h30 : Accueil des participant·e·s</p>  <p>18h45 : Un petit mot d'intro <br>Par Florian Harmand (designer-chercheur, laboratoire MICA) et Rémi Labarthe (doctorant en géographie, laboratoire PASSAGES).</p>  <p>19h00 : chaque acteur·ice des communs numériques se prête à l'exercice... <br>• une courte présentation et un cas d'usage (10 min) • une démo (5 min) • des réponses aux questions (15 min)</p>  <p>20h30 : doléances pour les communs numériques par les participant·e·s <br>• de quoi ai-je besoin au quotidien ? • ce que j'ai déjà essayé • ce qui bloque dans mon usage des communs numériques</p>  <p>21h15 : discussions libres</p>  <p> Intervenants et fonction  <br> Structure porteuse  <br> Structures associées  <br>  </p>  <p>Teritorio</p>  <p> Lieu de l'événement  <br>  Accès :  événement gratuit mais inscription obligatoire (30 places max).   Lien si inscription :  https://framaforms.org/soiree-cooperer-avec-les-communs-a-la-maison-noesya-le-091226-1792507670 Contact de référence :  Florian Harmand - florian.harmand@u-bordeaux-montaigne.fr <br>Maison noesya <br>15 rue des Bouviers</p>  <p>33800 <br>Bordeaux <br>France</p>
 
 date: "2026-12-09T18:30:00+01:00"
 dates:
@@ -81,7 +81,7 @@ breadcrumbs:
 design:
   full_width: false
   toc:
-    present: false
+    present: true
     offcanvas: false
 
 current_time_slot:
@@ -136,7 +136,7 @@ header_cta:
     Inscription gratuite
 
 contents_reading_time:
-  seconds: 65
+  seconds: 56
   text: >-
     1 minute
 contents:
@@ -157,7 +157,7 @@ contents:
 
 
   - kind: block
-    template: chapter
+    template: title
     title: >-
       L'événement est
     slug: >-
@@ -173,6 +173,19 @@ contents:
         heading: 2
 
     data:
+      layout: classic
+
+
+  - kind: block
+    template: chapter
+
+
+    ranks:
+      base: 3
+    top:
+      active: false
+
+    data:
       layout: no_background
       text: >-
         <ul> <li>Organisé et animé par l’Université Bordeaux Montaigne.</li> <li>Soutenu par Bordeaux Métropole et s’inscrit dans la semaine des Droits du Numérique.</li> <li>Hébergé par la maison noesya.</li> </ul>
@@ -180,7 +193,7 @@ contents:
 
 
   - kind: block
-    template: timeline
+    template: title
     title: >-
       Au programme
     slug: >-
@@ -188,13 +201,26 @@ contents:
     ranks:
       base: 2
       self: 2
-      children: 3
     top:
       active: true
       title: 
         value: >-
           Au programme
         heading: 2
+
+    data:
+      layout: classic
+
+
+  - kind: block
+    template: timeline
+
+
+    ranks:
+      base: 3
+      children: 3
+    top:
+      active: false
 
     data:
       layout: vertical
@@ -225,7 +251,7 @@ contents:
 
 
   - kind: block
-    template: chapter
+    template: title
     title: >-
       Intervenants et fonction
     slug: >-
@@ -241,10 +267,7 @@ contents:
         heading: 2
 
     data:
-      layout: no_background
-      text: >-
-        <p>Vincent Bergeot (directeur chez Teritorio), Eloi Rivard (développeur de LaSuite.coop chez Yaal Coop), Alexis Benoit et Olivia Simonet (développeur et développeuse chez noesya).</p>
-
+      layout: classic
 
 
   - kind: block
@@ -252,8 +275,8 @@ contents:
 
 
     ranks:
-      base: 2
-      children: 2
+      base: 3
+      children: 3
     top:
       active: false
 
@@ -291,21 +314,34 @@ contents:
 
 
   - kind: block
-    template: organizations
+    template: title
     title: >-
-      Structure(s) porteuse(s) de l’activité
+      Structure porteuse
     slug: >-
-      structure-s-porteuse-s-de-l-activite
+      structure-porteuse
     ranks:
       base: 2
       self: 2
-      children: 3
     top:
       active: true
       title: 
         value: >-
-          Structure(s) porteuse(s) de l’activité
+          Structure porteuse
         heading: 2
+
+    data:
+      layout: classic
+
+
+  - kind: block
+    template: organizations
+
+
+    ranks:
+      base: 3
+      children: 3
+    top:
+      active: false
 
     data:
       layout: grid
@@ -327,7 +363,7 @@ contents:
 
 
   - kind: block
-    template: organizations
+    template: title
     title: >-
       Structures associées
     slug: >-
@@ -335,13 +371,26 @@ contents:
     ranks:
       base: 2
       self: 2
-      children: 3
     top:
       active: true
       title: 
         value: >-
           Structures associées
         heading: 2
+
+    data:
+      layout: classic
+
+
+  - kind: block
+    template: organizations
+
+
+    ranks:
+      base: 3
+      children: 3
+    top:
+      active: false
 
     data:
       layout: grid
@@ -380,7 +429,7 @@ contents:
 
 
   - kind: block
-    template: contact
+    template: title
     title: >-
       Lieu de l'événement
     slug: >-
@@ -388,13 +437,26 @@ contents:
     ranks:
       base: 2
       self: 2
-      children: 3
     top:
       active: true
       title: 
         value: >-
           Lieu de l'événement
         heading: 2
+
+    data:
+      layout: classic
+
+
+  - kind: block
+    template: contact
+
+
+    ranks:
+      base: 3
+      children: 3
+    top:
+      active: true
       description: >-
         <p><b>Accès :</b> événement gratuit mais inscription obligatoire (30 places max).</p><p> <b>Lien si inscription : </b><a href="https://framaforms.org/soiree-cooperer-avec-les-communs-a-la-maison-noesya-le-091226-1792507670" target="_blank" rel="noreferrer">https://framaforms.org/soiree-cooperer-avec-les-communs-a-la-maison-noesya-le-091226-1792507670 <span class="sr-only">(lien externe)</span></a></p><p><b>Contact de référence :</b> Florian Harmand - florian.harmand@u-bordeaux-montaigne.fr</p>
     data:
@@ -434,7 +496,7 @@ contents:
 
 
     ranks:
-      base: 2
+      base: 3
     top:
       active: false
 
