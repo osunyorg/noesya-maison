@@ -127,6 +127,10 @@ from = "/agenda/2025-03-06-dia-de-muertos/index.html"
 to = "/agenda/2025/dia-de-muertos/"
 
 [[redirects]]
+from = "/agenda/2026/lexique-en-colere/index.html"
+to = "/agenda/2027/lexique-en-colere/"
+
+[[redirects]]
 from = "/louer-la-maison/index.html"
 to = "/fonctionnement/louer-la-maison/"
 
